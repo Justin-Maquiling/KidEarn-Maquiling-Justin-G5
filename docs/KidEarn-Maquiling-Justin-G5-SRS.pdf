@@ -1,0 +1,1021 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+/Title (KidEarn Software Requirements Specification)
+/Author (Justin Maquiling)
+/Subject (Final SRS for KidEarn)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 7
+/Kids [ 4 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 22 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1314
+>>
+stream
+Gatm:>>O9?&:X)OQq%X\K?(IRqfYd:mH#=-BXR:PE?T-N`<cbmn`*\oPL?bMBNJ22Mt8qbh`'Tc$ipG7'Ygs]i*loR<s6HM2@#Bn@J1-_B;;@:1<[aR5dHh)##Kt!J\N;W^`Y??V#a:1Ler*\%d'[ahOY&9/F)(1$H%PYJ5S+;!#:?DX'c9oYadPC8XM7;d+GQ;DQcPf8:t0!85MpW5\Ye+m[#4npK5+rob+75_.=`NX5N'^F5%Eer0'<-(M-J$_])9TeeLmgf*^ABi\FTk3=kZh390igQp&=Q1oON_We<[[baR@Wo\KVNmJ_%r1g4a_JV;SoNIe1bL.Tp*:Eq,0"\Cs.'Xn]OK`oI-_ALAPq#$!OM3tt%7%87XUppI1ZQ)`SI\'gDIJ`KKCV0sDR_P!lOWMS[HDKKI=>\7q-A2_4!t/uKMquDX:8Z:KHV(o'>PIbpGZVGeCEp7&/Kmg?MYM;PZ=7-NBh6L+5&!>PHp;sqf0UpC&e2oRBbPq/WT"fPd&!(k,Tms]E#(9m'UT0^o=6@9["R]2'].cf2ifTW@,h00A[;Xt5e_;EIr?,n2FR=A9Gie!i4m#4M%_@8Ud>*B3U;Tb+FJo,Ci^,EIM^]L&cl[R9UH$k$!5ObmhnI+mBmD`R\BZ^gQJ6oBKJE8Z73_LodPh[A+B3_e]ft);Zeb6C)P-Yl&EXQTnMEZ'eFccP=^s$a.2:p98dhcVUs9cPi/21pn!etDPq%T7O.r8,Ks!oLH*-,'8l#>`k+\)>n2(^#IGK"lc4p,O'&O2*m8DMR3)ud9TRe?O#3h4+3W&UkM*o&Np2[fmErogMIUq#Un'Rim&9>qGPR:Lea\#>b2tQd/-ghLc/V1C/_X"`k<FjZV7n!P6S4<?@r[Ot'fNIDFm_A(9so],QP%'o^*sMFJsWlW<"2q&EZ+#H!4$g!D*/fp><Z8.fjSLGbhbXo%`XO:_W#<\@\6giEA^"d(Tj@?)PG`)<`!$Q+X4eMi2cjlGEO+e>?\VD.--D30<*!8:OXJ4+j=UKd4ta0dP;lTX3j%42U&E4Iu8('C.#>?30!q2$k_7V8V/qC;;XL-rM"#^-ck,VW#]sj%Z5!u`o52(i7CH/1[n-'g,$h!/j4igWS>^r77>QbLG[30U.agr60=*Nq'(N<j5Fd9?`(QWSTV2r'NYo]7hiL):p6Vg]7i&*9q5cjAe.<<q>1`MB"kcrD3UX4,'Gt?*n0u"JJWM8l!dN`K5-WRF=i0#>Bf,oTdY!'*ZFM*V=?e4Ab1NC\V%P7/_!K"D4GZS_7R&o=&&'gU%<!ScCJl<"p@C[!TM9@)?~>
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F1-0 19 0 R
+/F1-1 24 0 R
+/F2 8 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Contents 10 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+10 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2336
+>>
+stream
+Gatm=968iI'#+6EFNqo`,p<Cu,*,=^9P%P"Z*h31\Nj[u6p^q^!(s#dq=.Yu4sW.sAS6:F!s@cdpbfY["3_p=!4`'<BE6m@iQVT;4G;f7Gg'W!rW]jTX05SUa9/$3^j)FTM[W]U6Om^LV'(:W(9fcNP_[%790t<<l^t>+HPr6p=k[(i;&2QF#V8`&49Lo=BFuS%lJ8`N_]d<-(rIPW=W52`Ja6ZSGq4i*J)FY:h-LqO48df)K+0;CiI6]=>g#GnWG0nCZf">UIYQr[hJ!be+]!Z#M]g+s?s-5Qi9obYeN8[)/<6ET,`UG#m>!RS^BSWo'+]cjQe"3si-4_!Q*jR1!fhs>pN$E9^^V(3XO'3pK.mS['<EQ^P:0p\OIb&&,W5qeam)*o^0ZfBA'Z(>BQ_]b+1MtC!I0dbHjG;$'Wj'^?sV[RU*Y-E?TU)+M>K*Dhg/$6iTU*]Hk_Zj*g'InP*6R!A'Pl>Y`L5H7R%]/6I8IIDd0Qu(7BA?LWT"tL1M[uMb_,rfCsL`J,KWW$Z/KDY!OO?@o0]RaC\ZR?!)\=[B\:ppse9`Yu<;`ST+P]eft$".oFn_cou,r.YZ@6!%Y.h:27[S=lHmn6G4!I9@1gkg)Bo-$O9_AVSF'?B1E)K[r626^R]pPV-dHd[ak[7@B[qBFfkDB6R13gZhEm!YtIB@K?&Va(DO6%^j(qfYhZu;INOhB<I.\7M8h^l5D4%_ZLigBd@g4@bm^DRcEr;Sjpg`Hh%HnIBS9>[8;5',UpLnsKmfd`+dV%C[#3X"Tuu?["8[UbnmN'[@0<sb>P-\?mk#;s#0)1!U?j_SGSWe3"r9^#R)cuT9!nA_%#`+6j'?s')>7AM;o`!)i@rCF'8KB1Id2ta6V@*;GHmY#`'Xj_F5RHj.VEkVG#aBTn<=>XqP?t2l:V&?LdL7iN2Z%c6m^R(a=Z@t+f^c&N@JE,eeFBk=Lcq(#Gr21SE9>MdDb(ok[F`<>3-tWlL09<7T2ZH(qaXd<+mkN[RTR3)bSXRE<Ym^\5EO?IlfJTPZ/.;=qp."q.7q4/=@F1K#&O4c.Dtk,i^_P)HOl95JFDp]p.M)M?:7^VuiYHd\2f_L%sZHeG+%g^WAr+O01QVRp'#Hbi+8C8E<O?PTEfQ$fsLn_hn3pB,j*X)X3F2fCD/)[Kl_k9"`#eCLJe5=\H-[:_XWYQ)mW2$4PXj<`ZA6/`"7`AgON0T[=)W:l1HZQGFq79$Dmk<c/UN]!YZ)\qHg+"tf2<X.X9k8hM/"&XhBFj'&')HXTOii;MT'PU`X=Bh1bd[XBXM^p^:53[cgV5O/&DQoYsjYX#`d&?lsnN=JcFEr`?-",O?P"637nhKms"[TfMNo_#"1aL&?QX%W:4$BrTk+2[tjf7(SHptBn>.JhJEJ<eN/Me:fpftM1tO;ZhEl\s06):WsWeXK`\FR*OHFH-6b;V5`\.=<q7IVW(2l"@9kQ#?jIc#\B7Nkm@Uh'rZ;<*uHTbdt+^n*g7(1E-Bgjm!\D_%7HZZdFJ24?,WTe2spAOMs'aht!V)mkONLXL*(m]]6QOo>*cNj=\D9N3h,*UD)YuUHq]]Xea?rdZ/Q'W:t2KTg/.o#\DV$@,3;A]$O'3aEAJ&6@H,Fmf%/*CkSlOm;4AaSUi\,;3b[5d#!4raG&&[ljoDb83Rjgok(^RamOa*[bLY[OVm_0$Xp)oI"gfqq%CLQY,.<%Sl'1/6fl?)E+AuB0=M=8&`GHW)'h><f8t7poIhDYqV&G+4C?"#IML&j,XfH=1gU;6Y^@$0EB`du3(k=IG@j"5ddVSCBu':t[c;n7hdP9CHt40n*:s:(%o@h<=?&K/%8fZILFMO60HrOcHT6]7^H.K'8eX&+PG.)#@.AFZ4s$OJc)8@0PU3M*p5gRf[P(bOO*)>t29\]81Sr.$XfEj5$:,u!Y1ilP:"@k4([34heRL],9D?fXLB?.9d_"4K:Wd_X/FYW7=j"U\52fRG?=7SADs)fLhDM4&GN@%YIk0g6M#BfEN7:#2:n"V91<a;S<S+L::L?n:25T2W-e@UT(t&k8]s*e`POBBeW/b?';g7h9W/WuHnuV=Q+\l-#($lI,H4N1E/s%ref/p(G7U+"%d)>0_=XtHpcCg/ep:ia^cf_55',F:Go"QR+q#WKR])C8<XV7`R+0)nIL-T1oVrPKX"eq?B,[rh=?Tq!+A>Sqtmf!86e%*'f2ZD>Vs)Q*;o5fC5@8R+''8b0H%D<_/hb.W<3)0Th^Duri^DiM%@A]5Za%8K8-bU!N:AWp'l/g5Nk=<FSQT4#i*t;.TfSiaX1e`2.1/@XB2oY$\b'ubP^Z-+AWIJ6jec,W`l1H_~>
+endstream
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1977
+>>
+stream
+Gatm<>Ar9+&q801R(&9c86A`52,@r7$b#;;)LKdo/nes8Z]ReDV!JPp5Q5%=ad1?0\hF12&NQ<Uk/-(9iXe?Th#AuGJ9Q'Zo76uS@D2jcZP_g`n:#iWrIb>C^l&mD0@CudJOT4P_5pBG"H_^GMfVF7#b84H"G<rVj^c`)PIc@BK/OM,5u`NQiZopm?jVn"0HjHbjoZG1ER)E<Z8?0-%.aZu5Ki?*0FIf1R9mJ,0F2mt]orX><6i@^`DS=".@em5[G`\30?h2Ir"j9.O,B$s_"'$Inf1b<&.5rEGbPCP;9%T4)G&;4Aa/\d_sD"9LG?c!nG_-E-P_"@h`Ft6[3FO2H>jr>p]mt,`+FQ)i\Ljm0V)UBBMG4k`Bc]8HRi,&d7!isanM!iGjM3FF-8/Fk7]d/'7^VaRh$\3Pd2#.PcW>q_=&="U97qu?l_.ENOC[L,sMknr.lOKdQIr/`t=A``DI6`0sH>H`'9oNFsqTBJcc>i[mjG)l(CIT>DhGF?a?<nM>`h5/-Qg[,gGRl(+2<N+UWPm*"$UJo&e!8P84:'1`J:7#$$?]/%GR*e4P@,gNoe]2HdB5)SM7JJga:J.;-u"&pCt8_Gp4;KW:\MCP.qh*1OAP%P@=q8,#d7)POKN5UqP$.8%7'X4_;g:%GaCb/t0FFUqGf$uWIq.tb132ddXDQpLq.V)B&+>pJU-d*d5oD64oD5_80ah*KBpmQ;nY\?fjWf!Ss1/=s&QF]_?I]!]rAC(1=DqJq&\mW/%#Y<VGm!7aOWXh9+@c4SKkZ5=?IX.g1)TJ2\>YSQU6L(bW5o]8G.h2cX&E_(FASaSZLL@3*5IKl3L.M;n9*J@N\"W7=kdPqV4?pthXEA>1nEY^k4g4=.VreM,r'+E:YI6I)Y#^9R&oJhOKAV70Jbm,C$a,p.(:5WrIF<AaTA!uHY:A'lc`Br/(a_)5$()d"9d-o=B,CRs(XZqLjA][_jOH:bu$d%%/OS*JO<Z"g(\O`PG$\-;;&';iOk.V*i2hg*<W27)G$LVJ:-QV@O$uR>.]ng%L*I$6i)JLc,LV48tULLqM8neN)%p^UNenC`LJbtKKE.^'ubDb<E7!?@iU9F,1KfEM[Z1@cp<mN'N8m$DH5lGWFS$5qr'^g&-*I!%A>ffEoYgqn8!ld@k!jrbcNUEY(*Yn:.gsVj784afDDa[q*q\F2@WonLt]h`QR%ogTq-']i/3`]-3X%"RQSIob#j0A4teS&*[[Jp$0:+V`Yb2A?L81t5e/3DC+Z'TL!*%d9X0d1!n@&4%LT%F<O$S&fO"LR!ZQ6dARn,&$Z<W>81V+5M)HG\XqF-N4a$#Cu5D_k^Lr?IGJg'mZo_85.+?GEo^Gs[M*]6AV@FN`Rf].O%>DY]38\)j7YXfOIH*L[9Bc;MF)s0pn_qC"Rb8a8jb."^>\Ui`QcPbYq-OQ%g]+F$=XnRrmu%LDcR!<LCp3'E%t>,$%UU!XSn"^>6I_WWTAN3.2;pb`"k6QMlbmkLs5-%bO<<Z?5`8qRa5)*jr5ZGm!h.u>YNH*Q(gggKn+s,uTura"pm]nP2G\(1m1`^=Kr`;L.i2aka%@Hf4]f0Z=WNj@X$\en4mauK:q!^:d"QC<OA2<")/FYJ]6mGPBkipC7l\2]j.K_$Dj$mW[L@5gXMHl<^\)Cs/R1bbET][dO`*8?HKRYLRe)bX$]@4?!!DoWHGWfk@e=^ka'J$,WchmBcCYH&D&\ur:`-O1ACE]Dgcp1Z_*S\<I^W/-IWb[\/i[VPg1hD;tT>Ok@NcdD([89XW7\K%Og1nAb3C4i7,J:"-%0[@='1^JC6!r>!rceS9#)Wtg:i)1Nd'URf3h.u&>*5-#<`r_Z(d='3CYS":E^g_$)SbWA,#$8.C&*MZfPuR^[JDC6o%a#`!,i,Er)u^#eU@d*0d8tq)iqnnDE;3"4Iu\jW5bm(dn&Sf#A@$X]]Z(E3i.P7,URk`L;Q;*K17\7ae71jX~>
+endstream
+endobj
+13 0 obj
+<<
+/Contents 14 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+14 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2660
+>>
+stream
+Gb!l!h/D(.%Y)f3_7.ZA-E?0G,>[RU@^j&*2GJ0E$P\KCR8IHe'1pIl_#Ej/8bS,+Rdj&a2_Tr\723li78i3-<%.q]!-S=-%D_9[GkIX0%H2%31aXq^I=ufG-atHK-j!SJ5\Q8a=Ul^_9+#ER+s;Ce%nN3X8jf89,U"Rhq/7W$^YH+F8D8&.;'&+o#UE/s+pX:X-jp^3lLe/T%#$Yg@169WP;J#p##7DPl5`e)rdc_CDUqK)>iKVD'fIJ!L+b&.q4*eqE+sOP;%id6=5W!%2^^GCMNF]#ngm?&*(XC</`?3o'@@,E1(qXS5a"S^9=naE?QPt](gB((IK+,ki<'"tDHgFgZ*9*ql'2'.JUcT0QIoH;Jp7K.&>fP8#@*H@-ZP4YpjQZ[KQs`uo?$CAAp`mG7WZ2RCrRJS&/0RMnuML.d+!@l%'6d1,6A[]>]PInBb^[_'te+4m?i>mQQNV,Mfc!/c/XW"5iO0uM\nuoQ&:(<-JE-#I409m:q0W0lJBXZCfXFRTgFnH,X#rT)p'q2,_q%"2N#htTSm=fp.rGYmd;5q[u1qlR\paZ,)roO"]Al>&f:Lj"XV8XTC">Y-jcN]3seH_q()kDq@IScmK)1q<^GmOQN.)"ol,!NHZQ&LBhCEZDHQA;0'lm,DS>0(&Ph6UT%`KY)Wi;o,54a[.k*<iju#*lHUX`,Ua51,0r?d#JV;OA'hF_2aTLNniWW6$810Qg:?Y,Lb'#?.r/%9bH&2p3NH2j""4ine$I`:8)(8W4XH]7H)JAK8Fpl*C)_Mn:`%kIf_Pu%4bOk@/10#>Kc'0t:ASY*QD1WM0)O1LO_(62NC8Ku`EG!ReWp8.$Ck^Tn&PG47>qpnf))c*9,U(-+B6^bI$4k,)PQF'(Ku0@F93t[rF)dsf:g,1'c/mQd1XPN3_mSW)]Ma!pE=LW(o9Drq(8uYCX]\r)!>J"Ce75oo',!H#FW+G;pB9/n-5I4&2QN9,f8IeNa3.eC;l2Dn]V&+gd]!ZO>040A"^h:[\Q&9@UM&=HdkbZ6CZ]F\fH">k='8Lq\g2HSI4RG=B^e_3#Z@.G_CqNG\q%P-)@qP\A>2q8Xpk^?g.5ekNA[9=]!FSQko%]J_s@2j-p9Tks#d"EI1-.>."V&ar&9%doLk)C/MYljJt69Bhtc/H[d7G_iPUsPLI?n02Dho.8IcVS88ctA>kR!9go;a41;>!CPpas5,dGhHs0Peso>;\#b-rMYR5chk.+4u-_aea=QQ-_`8WJIBECf::p_FA6%'\1["+1J466?Z@hH<)1#?G",7(sc4*p+I.C4?A>M/>VP`r6TdQUCG/YM^.s>.'M<RI(=UE3)BS[?]\=Y#&tN;JVSJs#Oo;@"X$&T3c@U's,4h@)I4PK,)j]/QDsIVO')C1$<VFf5,HJ"&it-8*+Xf^!#<F3#33o;H5B(<Bp9\1Zj`I`E@D0UcsE/$H#L-9sf'PE5;BM.e/k@1F(5A5Zi*6"<4<&:+6WqXMUul$f>VgAL#3h`#2)L2gj+0;e"5MY24Zhib$Cn;bHE&l/;%>8qj^1pr:MYf1_7H/HS8Q&9*:$MR7um[V3nrEoXfR)aONuUO-su\s@H^7oR91f<C4EB2Z\*4667P7t]\M)OuB;`nmU#FfG/Y+mMe5X]kX'0nV8Y\7Vc;`YrV:QhX7$W9d43)dk8:_R6/oBHLQ(/Ek!sB>Ph74a2,f26<XcRFe`[^0[TWplC'Wmt=Q576d1u/NQ]mKAJu9?bi;!(gVN]G83^H.>$,u+gA7rnJCSJ$?oTpdIl;W_h$EVA)NZn1`q@0%l>@iCcqLK'&E-?RubdoR-gmi`jW@`"TQr:p2EY;A\kf0G\0S]q3H[AK*sPkG!"(X*Jcm'nn?P!fI7M0Z4"7M!Wom3i:IF1>_4VsJ896U!%XNjUo<a!g>?EJ!t5TVn/PR148[Egh'"UlD>:-fI"0&7D)pfJm5n/Z:4FI3VgnLsh)2;m+P4J9.ZH<OG$m7"J&a$5UZn$b9GHpRHCMCGY1?%2,gb^p2`%cXg`6c@>?8A\rTS`RkVCnT-OYk--b7,`MpJOaQl9[E@<:;`fYlSM3s`,?_dYq"L84Ma9*7M<Z^'%qfP-U8S0,OdEQ;h^#B?l#4'&hCOj&@YBAmBf3VL"qf;"HCed!fa9em>$3Fo@4S-OcWqh>7ZjoG:u#<TSBL'>WhG%642Adj_;+)DnWa#s@.b2%>u?hSf>#Y=JR!>fl1f2r&pc`?rj6;Hp[mZU%DU2Fc<6;?]O.hi6T1o7^?!N,BCJ"+ntZ`8"m!o4`98mT.jnHQ$1C,6CDoCi.i9jWSqog/IM.JohAXQMfYI,J:q`mGiWb*M6nj%h,11VU`\(:C4!mOcTaIKi-![9/teVUXedLm>*CGMKp=S\$u9Y^7dp;RY(u:IEE*@t(,4D7,GUl-R\BXMOqP[n#!3)l1RCh#m?d:r,$C!Qh4Zn%NcPPm;^rV4BO7$Z']W_,-88Yg8JIgEB0^2m'BBQ7WpicYXF<#haJl8rdX%#9+au(3eD)h@DZsYp$ZC-fqUm-*)k%BrFOh-.[.?/bD8FW=S`W1`l@EO*,O4jMY\)Z1Xe$5H\jlE'_UKCUB\8YXZA]9-r?3&qj3nX#L!FqljL\/_pAo,&jsNg->5047ok5Y"Ml;48?Adhsc/[rrNW7E[^~>
+endstream
+endobj
+15 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 3076
+>>
+stream
+Gau/[?$"aYo%h&ihs0OK#f1FSSru"rV+iVBj-tCM8B=+k&deV2eP(JjblZgY&mJ<joQ2E;[,>C0qn3@E!<b[T^L[N:q@6iEV*IDXgAm4)%!V1!c/$p:.hWNs/Q*^u8:rGu'&f"*]"_u'J1M4%S3on9TTg]F-k;`=Y<9N=d1mr"fLV53;%WkdPG$!J,W*Z\"AukHo>FI]EtZKSV(kPO\81%!%oL#KWeGr\PMDN-;]K]NQVJscnCD:J[,\"8LlrW!ES$eFi*UHt)=Ds^LZVGGdM,6D"\G9faU=mGDL]95rF&PmiYWS)dYMG5?e4`2HO(*k]Eb8,pJ)[T_Op0f-Yh&c,N6;B`;Q";5O^0VH*cW?iY@,4Qqh=c?qmAc`'HT'qiT]U81(tK])$G)Cldtcd2[@sc$@-"NX<L-nr't#ckN;k"t6S=R)%IZ[8aL/jM"Cqpm-Ri:IYt19PKdo$#,Rbq#;m?^86?lNW]]C<PQUQn:m34:ufBrk-[<:`HA/uRVQ$s/_^Z4^hc#1HrnK9Y<X2;i=-&%r9kXZ%BmQ<fI=?I'drKJ$)rS<ieDr@q^lo,c*[ai[Tji+jun(CXYd[71Yd^f8;d3N7n\\kN$OM3"Kg`3%(rE5_#O>(.%fpa!g<CcUqd@sJ.u^f"Y#NW$^8(;^.V@%4SIS[p+Rf?%q#p+KOhFA__`P/8$GMRj#irC&#.*)SA@t,k]*1iYgYRZSARAR1jkhV'C7aX+e^7!"YpO>$%$jS2PH9<hU8K<&$0K!K4"*?3/+::8`E]o5^d+6@IGA@4%E!5iVMB6:RXbCO<;G&EAUIc7q(LDM#S`$4F%!_J<5HAji!6!n&7'AO!N#7]tM)ckfdlqH/:-f(YYhZ4Si8U.4N!W=lX-j*.56W^&QVe<nG-%FP.)r648F;>(X&uE<QSU[_SQb>d^Zl/*L1,V;ndm[A\U79[kTF0s(sa<@_Ho"^I^e*^''bVD'Vn"b2=8PcW9IGO&FsrY0P[SsECqOIH]'n`!R!Lt6F*b'eV3*F_Xh-.O0/;26IDHe"N9Dp=g#H\I8(M4Rop;!&[]TpGEq=t<hT;g)aV%25jPp/bWHknr-bej?f?(DO'+ioT)FY'3JV([j(mi7dfNM"[o`.:#iUd>VJ"47/f+)c?2eGm4;kT&%2sQ4sZCDgsE"67_8C'f-g]:FM<[(7`Kn/&r[,C^lkiZgBG:?@hOqT6Y,^S)*Jf7#OX+FVRrXcUg+7&nOWPa6.$Hk]sYCk"meG>t_%E4X9>J$OD/EBe.jS%Qj!"oa2a.V4I+_@@I_1WDBqQLOSoNm<2+iPX#Bh3UoRtZ5mK$aqD[.jE.$\N#%]/*NN7+kui3N`WaJNP^"r.nKlM.0A6ZD>$tnj]@f:pN/Be0HHlfaKPiq&d`5PLIg`?!mqqRe[)2Z!"EZ<TSQ*UH=%Xsp8-Ngc6.]E>d)n_fJl]<=&#*690P@fQX?,4r6$tqG<o12c2HrgejLsW"^F5,.iGOQR:i<,hZ\BO^bN3S"!=@`k^V)^6U]RA?g!T)<C/riCbXaElB)4/sGSf(aD!RkZcf:sM4p-0*qDeHCSB,E90:S)8k=&.PI)3JZ^FgMc`DjM4B'_Q`,lM;2\No)c&iS'Z`(n2ELE1:Fn/oq+%>nYi03^)>!q2(<\Pml?WTgQ;,'4l(=lf@U<t)ORl9KRZ7bDhOKoI1$<l8@h'o.E@%iZcjFZ%e'g"D7j0He[,9<r4raChkk\^Sp;3]"ZaC/-MCloDC8]sW0;Q9I0;VR<pPdI+J9G5#3R_[iL<8]-9?U-;c$YQE4<F]Y9<Wt'1O_cMI[."5Q+k@qh-kL0dileBZ1GVmX1:%4#Xkq78<0='9)/RY,1kkps<C%e'2T!Npj[g'sKaGk9Ug2MMdn0`DZ<J!/MW*uH3j4^ZM*lR[NIhSr"!=X^C.`(d<%4KXno0""^=+DTX]B)DB<:Njk+T4E.0&a^p+,&h:^,:#^"WO\nG/ph[4RMX[l314;?3(V*hrg,)-dKQJOjfulbB55BXM*fnARE3aQsbF0k5ZEf9bhr[1WTK>Ct,(UN\k#u3M\I5]HrWN[8%;DXKMA(+cmrWG4Ii(?=L!B=m;PlL<om1b<9RT>GI3:&cBXcfKPp-+</:iT*Nr;,kY48E;*3(9g]D>D5:UJc]Tl7XjBP;j4W9!b%!`ZcZJQkAAPA6?+]FHUr.bb&%At*]NVZ4@BN4)P+ZakK;X_'``^,In/>L4I<='kfL[ZRfRG2k]s9N.?==JgQ/7DSl@d!ipD_(T`#r:_&tR():29DQA^)+TMQUk?eb$QoXu3gU+#f?/[:?*,\(Fi]X_ZNERI^k\Sc+N\pq`tI!M7Xq)R>8DdPm#!XFEnj^L'k5Hu<+`U'(si;/4S+^"a7`o`tsq5]H:(s.0%(f^].`2i8W+DE.^a]QFA2jT)Ytee)S^4j_GO#G>925W_:QJTa$Rm@88$g>r=Aj3\HPQT`^?5R3rd%R<,P*.`8n!:>/T"PRDtZt%>]Alh.:N\1Qu?&b(DBsB/nMX[/BMSoEJ'aBXOha3G%CP;ZZpeX.(/fDf=n-U?_n@I)c2OeW%\VU@NJ)3314bX/U2UXn_32/-h3(h%3#*L)hnMbPX"!,lS`US&sOUtakc5]Q:Huei_<_oLi$;Oo9g_?-O<H*?gY6MHG9rIMA"rLLJUM\]#VDFe6@-lMp>NXU.&B@bEmbd2@Y4f;\>K`2[p4L1#pqr]_.4^_Hl1QAN!Br*P,eRPD\oh9Tm,]?uUKIO7V@rV)GIJ;@5bHYM%EJt],bULpOp9+Qa!]XOF7lt_]Y8gJF0aoFYk7&0i[J#gj&,^(f\H;6o/ace9UBAU6XP21,a9VHV6[?P+rRk8D@YF879N=t:]/F<$n/fo'YTaG0O.pp4t@7JiLnS;+"lZBJ"rB9)3#lfJSM,/f64+;WX9ZtEZ8PO?^Hs`aqf_hL"WKR7eEiqp`Ra]#`_hr@sanCa(iEVX[PJ5R+JKYo_HJAhcA;C3Z4Coir"8S[?\If]pp_;JjXoJehD4d3YQR1iLW>DqNhmk^GT]=@g\d0Iggm'Bekdt07g`ZF<q`M><enIA(l[Tj!QGkY5SrAGF*@~>
+endstream
+endobj
+17 0 obj
+<<
+/Contents 18 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+18 0 obj
+[ 20 0 R 21 0 R ]
+endobj
+19 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+20 0 obj
+<<
+/Length 8659
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.090196 .196078 .301961 rg
+n 0 780.48 612 11.52 re f*
+BT /F1 8 Tf 9.6 TL ET
+.380392 .45098 .513725 rg
+BT 1 0 0 1 48.24 764.64 Tm (KidEarn | Software Requirements Specification | v1.0) Tj T* ET
+.839216 .870588 .898039 RG
+n 48.24 37.44 m 563.76 37.44 l S
+.380392 .45098 .513725 rg
+BT 1 0 0 1 48.24 24.48 Tm (Justin Maquiling | Section G5 | December 4, 2026) Tj T* ET
+BT 1 0 0 1 538.408 24.48 Tm (Page 7) Tj T* ET
+Q
+q
+1 0 0 1 54.24 718.48 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (6. External Interface Requirements) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 696.48 cm
+q
+.184314 .435294 .560784 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (6.1 User interface) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 664.48 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 13 17 Tm /F1 9 Tf 13 TL -9 0 Td (- The application shall provide server-rendered pages for registration, login/logout, profile editing, parent and kid dashboards,) Tj T* 9 0 Td (linking a kid, chore forms, review, and confirmation actions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 632.48 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 13 17 Tm /F1 9 Tf 13 TL -9 0 Td (- Forms shall use labels and field-level validation feedback. Django messages shall communicate completed actions such as) Tj T* 9 0 Td (linking, assigning, submitting, reviewing, and deleting.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 600.48 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 13 17 Tm /F1 9 Tf 13 TL -9 0 Td (- The shared layout shall load the responsive site stylesheet and provide consistent navigation, content, and status) Tj T* 9 0 Td (messages.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 578.48 cm
+q
+.184314 .435294 .560784 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (6.2 Software interfaces) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 546.48 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 13 17 Tm /F1 9 Tf 13 TL -9 0 Td (- Django ORM shall persist user and feature data in PostgreSQL. Production database connection details shall be supplied) Tj T* 9 0 Td (through DATABASE_URL and SSL shall be required.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 514.48 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 13 17 Tm /F1 9 Tf 13 TL -9 0 Td (- WhiteNoise shall serve collected static assets in the production web process; Gunicorn shall serve the Django WSGI) Tj T* 9 0 Td (application.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 495.48 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 13 4 Tm /F1 9 Tf 13 TL -9 0 Td (- No third-party payment gateway, banking API, email provider, or public REST API is part of the current system scope.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.24 473.48 cm
+q
+.184314 .435294 .560784 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (6.3 Communications) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 428.48 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 30 Tm /F1 9 Tf 13 TL (Production access is provided over HTTPS at https://kidearn-maquiling-justin-g5.onrender.com. CSRF protection and secure) Tj T* (session/cookie settings are enabled for production. The application is intended for ordinary browser-based HTTP interactions;) Tj T* (no real-time communication is required.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 395.48 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (7. Non-Functional Requirements) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 113.38 cm
+q
+.090196 .196078 .301961 rg
+n 0 275.1 515.52 -20 re f*
+1 1 1 rg
+n 0 255.1 515.52 -40.9 re f*
+.956863 .964706 .972549 rg
+n 0 214.2 515.52 -30.6 re f*
+1 1 1 rg
+n 0 183.6 515.52 -30.6 re f*
+.956863 .964706 .972549 rg
+n 0 153 515.52 -30.6 re f*
+1 1 1 rg
+n 0 122.4 515.52 -30.6 re f*
+.956863 .964706 .972549 rg
+n 0 91.8 515.52 -30.6 re f*
+1 1 1 rg
+n 0 61.2 515.52 -30.6 re f*
+.956863 .964706 .972549 rg
+n 0 30.6 515.52 -30.6 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 260.1 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (ID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 260.1 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Quality attribute) Tj T* ET
+Q
+Q
+q
+1 0 0 1 150 260.1 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Requirement) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 239.8 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (NFR-01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 239.8 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (Security) Tj T* ET
+Q
+Q
+q
+1 0 0 1 150 219.2 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 23.1 Tm /F1 7.8 Tf 10.3 TL (Protected feature pages shall require authentication. Server-side role and object-ownership checks shall) Tj T* (enforce parent/kid boundaries. Passwords shall be handled using Django authentication and password) Tj T* (hashing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 198.9 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (NFR-02) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 198.9 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (Data integrity) Tj T* ET
+Q
+Q
+q
+1 0 0 1 150 188.6 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (Relational constraints, model validation, transactions around critical workflows, and unique) Tj T* (reward-per-chore rules shall prevent invalid or duplicate reward records.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 168.3 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (NFR-03) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 168.3 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (Persistence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 150 158 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (Production records shall be stored in PostgreSQL and remain available across user sessions and) Tj T* (application restarts, subject to hosting/database availability.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 137.7 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (NFR-04) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 137.7 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (Transport security) Tj T* ET
+Q
+Q
+q
+1 0 0 1 150 127.4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (Production requests shall use HTTPS; database connections shall require SSL. Secrets shall be) Tj T* (supplied through environment configuration and shall not be committed to source control.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 107.1 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (NFR-05) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 107.1 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (Usability) Tj T* ET
+Q
+Q
+q
+1 0 0 1 150 96.8 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (Role dashboards shall surface actions appropriate to the user role; form errors and workflow success) Tj T* (messages shall be understandable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 76.5 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (NFR-06) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 66.2 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (Responsive) Tj T* (presentation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 150 66.2 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL -0.018863 Tw (The shared web layout shall adapt to typical desktop and mobile viewport widths. No native mobile client) Tj T* 0 Tw (is required.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 45.9 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (NFR-07) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 45.9 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (Maintainability) Tj T* ET
+Q
+Q
+q
+1 0 0 1 150 35.6 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (The system shall use Django apps, named routes, models, forms, templates, migrations, and automated) Tj T* (tests to keep concerns organized.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 15.3 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (NFR-08) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 15.3 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (Availability) Tj T* ET
+Q
+Q
+q
+1 0 0 1 150 5 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (The service shall be reachable when Render and Supabase are available. No uptime, response-time, or) Tj T* (concurrency service level has been specified.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.839216 .870588 .898039 RG
+.35 w
+n 0 275.1 m 515.52 275.1 l S
+n 0 0 m 515.52 0 l S
+n 0 0 m 0 275.1 l S
+n 515.52 0 m 515.52 275.1 l S
+n 0 255.1 m 515.52 255.1 l S
+n 0 214.2 m 515.52 214.2 l S
+n 0 183.6 m 515.52 183.6 l S
+n 0 153 m 515.52 153 l S
+n 0 122.4 m 515.52 122.4 l S
+n 0 91.8 m 515.52 91.8 l S
+n 0 61.2 m 515.52 61.2 l S
+n 0 30.6 m 515.52 30.6 l S
+n 46.8 0 m 46.8 275.1 l S
+n 144 0 m 144 275.1 l S
+Q
+Q
+Q
+q
+1 0 0 1 54.24 86.38 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 13 Tm /F1 8 Tf 10.5 TL (Performance targets and maximum user-load requirements are not defined for this academic deployment. The hosting plan may sleep after) Tj T* (inactivity.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+21 0 obj
+<<
+/Length 205
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+528.48 18 38.16 14.4 re
+f*
+0.380392 0.45098 0.513725 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 538.408 24.48 Tm
+(Page 6) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+22 0 obj
+<<
+/Contents 23 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+23 0 obj
+[ 25 0 R 26 0 R ]
+endobj
+24 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+25 0 obj
+<<
+/Length 8345
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.090196 .196078 .301961 rg
+n 0 780.48 612 11.52 re f*
+BT /F1 8 Tf 9.6 TL ET
+.380392 .45098 .513725 rg
+BT 1 0 0 1 48.24 764.64 Tm (KidEarn | Software Requirements Specification | v1.0) Tj T* ET
+.839216 .870588 .898039 RG
+n 48.24 37.44 m 563.76 37.44 l S
+.380392 .45098 .513725 rg
+BT 1 0 0 1 48.24 24.48 Tm (Justin Maquiling | Section G5 | December 4, 2026) Tj T* ET
+BT 1 0 0 1 538.408 24.48 Tm (Page 8) Tj T* ET
+Q
+q
+1 0 0 1 54.24 718.48 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (8. Verification and Acceptance Criteria) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 696.48 cm
+q
+.184314 .435294 .560784 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (8.1 Acceptance criteria) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 458.28 cm
+q
+.090196 .196078 .301961 rg
+n 0 234.2 515.52 -20 re f*
+1 1 1 rg
+n 0 214.2 515.52 -30.6 re f*
+.956863 .964706 .972549 rg
+n 0 183.6 515.52 -30.6 re f*
+1 1 1 rg
+n 0 153 515.52 -30.6 re f*
+.956863 .964706 .972549 rg
+n 0 122.4 515.52 -30.6 re f*
+1 1 1 rg
+n 0 91.8 515.52 -30.6 re f*
+.956863 .964706 .972549 rg
+n 0 61.2 515.52 -30.6 re f*
+1 1 1 rg
+n 0 30.6 515.52 -30.6 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 219.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (ID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 219.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Acceptance criterion) Tj T* ET
+Q
+Q
+q
+1 0 0 1 304.8 219.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (Observed result) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 198.9 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (AC-01) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 188.6 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (Parent and Kid accounts can register, log in, log out, and reach their) Tj T* (own dashboards.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 304.8 198.9 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (Passed in the live deployment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 168.3 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (AC-02) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 158 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (A parent can link an existing kid account and assign a chore with a) Tj T* (valid due date and reward.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 304.8 168.3 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (Passed in the live deployment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 137.7 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (AC-03) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 127.4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (A kid sees the assigned chore, can submit it, and does not see) Tj T* (another role's dashboard actions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 304.8 127.4 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (Passed; kid access to parent-only chore creation returned) Tj T* (HTTP 403.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 107.1 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (AC-04) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 96.8 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (The creating parent can approve the submitted chore, and an) Tj T* (approval creates exactly one wallet reward.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 304.8 107.1 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (Passed; test wallet showed 5.00 after approval.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 76.5 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (AC-05) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 66.2 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (The approved status and wallet balance remain after logout and a) Tj T* (new login.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 304.8 66.2 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (Passed; the kid dashboard showed 5.00 after) Tj T* (re-authentication.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 45.9 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (AC-06) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 45.9 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (A parent can create, read, update, and delete an eligible Open chore.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 304.8 35.6 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (Passed; the temporary CRUD test chore was created,) Tj T* (updated, then deleted.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 15.3 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 7.8 Tf 10.3 TL (AC-07) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 5 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (Required chore inputs reject an empty submission; business-rule) Tj T* (validation rejects invalid dates or amounts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 304.8 5 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 12.8 Tm /F1 7.8 Tf 10.3 TL (Required fields were browser-invalid; automated validation) Tj T* (tests are part of the Django suite.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.839216 .870588 .898039 RG
+.35 w
+n 0 234.2 m 515.52 234.2 l S
+n 0 0 m 515.52 0 l S
+n 0 0 m 0 234.2 l S
+n 515.52 0 m 515.52 234.2 l S
+n 0 214.2 m 515.52 214.2 l S
+n 0 183.6 m 515.52 183.6 l S
+n 0 153 m 515.52 153 l S
+n 0 122.4 m 515.52 122.4 l S
+n 0 91.8 m 515.52 91.8 l S
+n 0 61.2 m 515.52 61.2 l S
+n 0 30.6 m 515.52 30.6 l S
+n 46.8 0 m 46.8 234.2 l S
+n 298.8 0 m 298.8 234.2 l S
+Q
+Q
+Q
+q
+1 0 0 1 54.24 436.28 cm
+q
+.184314 .435294 .560784 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (8.2 Test evidence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 378.28 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (The live manual verification was performed on December 4, 2026 using test-only parent and kid accounts. The flow covered) Tj T* (account registration, family linking, chore assignment, kid submission, parent approval, wallet persistence across logout/login,) Tj T* (validation of required form fields, role enforcement, and chore CRUD. The temporary Open chore used for CRUD verification) Tj T* (was deleted. An approved demonstration chore and its 5.00 virtual reward remain as test data.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 347.28 cm
+q
+.184314 .435294 .560784 RG
+.5 w
+.917647 .94902 .968627 rg
+n -8 -8 519.52 42 re B*
+Q
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (The project record reports 19 automated Django tests passing in prior validation. Test credentials are intentionally excluded) Tj T* (from this SRS.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 325.28 cm
+q
+.184314 .435294 .560784 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (8.3 Verification limitations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 280.28 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 30 Tm /F1 9 Tf 13 TL (Live persistence was verified by signing out and back in and reading the approved chore and wallet balance from the) Tj T* (application. The Supabase Table Editor was not inspected directly during this verification. Automated load, penetration, and) Tj T* (accessibility conformance testing have not been performed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 247.28 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (9. Limitations and Future Considerations) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 227.28 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 13 4 Tm /F1 9 Tf 13 TL -9 0 Td (- No real-money payment, bank connection, cash-out, or financial account integration.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.24 195.28 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 13 17 Tm /F1 9 Tf 13 TL -9 0 Td (- No email ownership verification, password-reset email workflow, push notifications, or messaging service is currently) Tj T* 9 0 Td (described by the implemented routes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 176.28 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 13 4 Tm /F1 9 Tf 13 TL -9 0 Td (- Public registration is limited to Parent and Kid roles; administrator accounts are created by staff setup.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.24 157.28 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 13 4 Tm /F1 9 Tf 13 TL -9 0 Td (- No formal uptime, scale, response-time, or retention policy has been defined.) Tj T* 9 0 Td ET
+Q
+Q
+q
+1 0 0 1 54.24 138.28 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 4 Tm /F1 9 Tf 13 TL (These items are outside the current SRS scope unless added in a future project increment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 116.28 cm
+q
+.184314 .435294 .560784 rg
+BT 1 0 0 1 0 3 Tm /F2 11 Tf 14 TL (End of document) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54.24 99.78 cm
+q
+.141176 .215686 .27451 rg
+BT 1 0 0 1 0 2.5 Tm /F1 8 Tf 10.5 TL (KidEarn SRS | Version 1.0 | December 4, 2026) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+26 0 obj
+<<
+/Length 205
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-1 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+528.48 18 38.16 14.4 re
+f*
+0.380392 0.45098 0.513725 rg
+BT
+/F1-1 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 538.408 24.48 Tm
+(Page 7) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000000015 00000 n 
+0000000167 00000 n 
+0000000267 00000 n 
+0000000316 00000 n 
+0000000505 00000 n 
+0000001911 00000 n 
+0000001978 00000 n 
+0000002085 00000 n 
+0000002197 00000 n 
+0000002387 00000 n 
+0000004816 00000 n 
+0000005007 00000 n 
+0000007077 00000 n 
+0000007268 00000 n 
+0000010021 00000 n 
+0000010212 00000 n 
+0000013381 00000 n 
+0000013572 00000 n 
+0000013606 00000 n 
+0000013714 00000 n 
+0000022426 00000 n 
+0000022683 00000 n 
+0000022874 00000 n 
+0000022908 00000 n 
+0000023016 00000 n 
+0000031414 00000 n 
+trailer
+<<
+/Size 27
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+31671
+%%EOF
