@@ -73,6 +73,28 @@ The in-memory SQLite database is isolated to the test run; no PostgreSQL
 service is needed for these automated tests. Run `python manage.py check` to
 check the project configuration.
 
+## Deployment
+
+The production deployment uses Render for Django and Supabase for hosted
+PostgreSQL. Deploy the `main` branch after the deployment changes have been
+merged into it.
+
+On Render, configure the web service with:
+
+- Build command: `bash build.sh`
+- Start command: `gunicorn KidEarn.wsgi:application`
+- `DJANGO_SECRET_KEY`: a newly generated production secret
+- `DJANGO_DEBUG`: `False`
+- `DJANGO_ALLOWED_HOSTS`: the Render hostname, without `https://`
+- `DJANGO_CSRF_TRUSTED_ORIGINS`: the full HTTPS Render origin
+- `DATABASE_URL`: the Supabase session-pooler URI
+
+Keep the Supabase URI and Django secret in Render environment variables and in
+the local, ignored `.env` file only. Never commit or share them. The build
+script installs dependencies, collects static files, and applies Django
+migrations. After deployment, create test accounts for each role and add sample
+chore data through the application.
+
 ## Branch workflow
 
 `main` is the stable branch. Feature work starts from `develop` in
